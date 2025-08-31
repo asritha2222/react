@@ -1,0 +1,248 @@
+/* 🌍 Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f9fafb;
+  color: #111827;
+  line-height: 1.6;
+}
+
+/* ✅ Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 40px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #4f46e5;
+}
+.navbar nav a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #374151;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+.navbar nav a:hover {
+  color: #4f46e5;
+}
+
+/* ✅ Buttons */
+.btn {
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+}
+.login-btn {
+  background: #4f46e5;
+  color: #fff;
+}
+.login-btn:hover {
+  background: #4338ca;
+}
+.primary {
+  background: #4f46e5;
+  color: #fff;
+}
+.primary:hover {
+  background: #4338ca;
+}
+.secondary {
+  background: transparent;
+  border: 2px solid #fff;
+  color: #fff;
+}
+.secondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* ✅ Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 60px;
+  background: linear-gradient(to right, #4f46e5, #2563eb);
+  color: #fff;
+  flex-wrap: wrap;
+}
+.hero-text {
+  max-width: 500px;
+}
+.hero h2 {
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+}
+.hero-img img {
+  width: 280px;
+  max-width: 100%;
+  margin-top: 20px;
+}
+
+/* ✅ Features */
+.features {
+  padding: 80px 40px;
+  text-align: center;
+}
+.features h3 {
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.feature-card {
+  background: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+.feature-card h4 {
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* ✅ Footer */
+footer {
+  background: #111827;
+  color: #fff;
+  text-align: center;
+  padding: 30px 20px;
+  margin-top: 40px;
+}
+footer p {
+  margin: 5px 0;
+  font-size: 15px;
+}
+/* ==== AUTH FORMS (Login & Register) ==== */
+.form-container {
+  max-width: 420px;
+  margin: 80px auto;
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.form-container:hover {
+  transform: translateY(-3px);
+}
+
+.form-container h2 {
+  font-size: 1.8rem;
+  color: #1f2937; /* dark gray */
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* Input fields */
+.form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.form-container input {
+  padding: 12px 14px;
+  border: 1px solid #d1d5db; /* light gray */
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.form-container input:focus {
+  border-color: #4f46e5; /* indigo */
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2);
+}
+
+/* Primary submit button */
+.form-container button[type="submit"] {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 10px;
+  background: #4f46e5; /* indigo */
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.form-container button[type="submit"]:hover {
+  background: #4338ca; /* darker indigo */
+}
+
+/* Links and text */
+.form-container p {
+  margin-top: 14px;
+  font-size: 14px;
+  color: #374151; /* gray */
+}
+
+.link-btn {
+  border: none;
+  background: none;
+  color: #4f46e5;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+  transition: color 0.2s;
+}
+
+.link-btn:hover {
+  color: #4338ca;
+}
+
+/* Back button */
+.back-btn {
+  margin-top: 18px;
+  border: 1px solid #d1d5db;
+  background: #f9fafb;
+  color: #374151;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.back-btn:hover {
+  background: #f3f4f6;
+  border-color: #9ca3af;
+}
+
